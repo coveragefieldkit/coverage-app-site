@@ -249,12 +249,14 @@
     <div class="copy">
       <span class="eyebrow" data-n="04">Measured coverage</span>
       <h2>Lenses don’t end in a hard line.</h2>
-      <p>A published image circle is one number, but light fades towards the edge, and how far you can push a lens depends on how much fade you'll accept. For <b>290 lenses in 33 sets</b>, Coverage uses measured illumination for each focal instead of the single figure:</p>
+      <p>A published image circle is one number, but light fades towards the edge, and how far you can push a lens depends on how much fade you'll accept. For <b>298 lenses in 37 sets</b>, Coverage uses measured illumination for each focal instead of the single figure:</p>
       <p><b>D</b> is the diameter where the light falls to 25% of the centre. <b>H</b> is where it falls to 10%: the point where the light runs out.</p>
-      <p>The measurements come from ARRI's Lens Illumination Guide, from Hawk, Vantage and Tribe7's published coverage tables, and from our own flat-field measurements, calibrated against ARRI's guide to within about half a millimetre on average. Zooms are measured at several focals and interpolated between them.</p>
+      <p>The measurements come from ARRI's Lens Illumination Guide, from Hawk, Vantage and Tribe7's published coverage tables, and from our own flat-field measurements, calibrated against ARRI's guide to within about half a millimetre on average. Fourteen zooms are measured at several focals and interpolated between them.</p>
+      <p>Most zooms come with one published circle for the whole range. Makers quote what the zoom guarantees, which is its wide end, and every zoom we've measured opens up toward the long end. For those zooms Coverage estimates the circle at the focal you pick, growing it more slowly than any zoom we've measured, and marks the result with ≈. At the wide end it's the maker's figure.</p>
     </div>
     <div class="side">
       <div class="formula"><span class="lbl">Between two measured focals of a zoom</span><span class="eq">D(<i>f</i>) = D<small>a</small> + (D<small>b</small> − D<small>a</small>) · (<i>f</i> − f<small>a</small>) ÷ (f<small>b</small> − f<small>a</small>)</span><p class="where">A measured value never undercuts the published circle when it's only a lower bound.</p></div>
+      <div class="formula"><span class="lbl">A zoom with one published circle, estimated</span><span class="eq">D(<i>f</i>) ≈ IC · (1 + min(0.08 · ln(<i>f</i> ÷ f<small>wide</small>), 0.25))</span><p class="where">IC is the maker's circle, f<small>wide</small> the wide end. Behind a converter, never more than the converter's own circle.</p></div>
     </div>
   </section>
 
